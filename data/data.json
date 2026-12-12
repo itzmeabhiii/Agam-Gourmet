@@ -1,0 +1,224 @@
+{
+  "settings": {
+    "brandName": "Agam Gourmet",
+    "brandLogo": "./assets/images/logos/agam-mark.svg",
+    "seoTitle": "Agam Gourmet — Artisanal Pantry, Single-Origin Spices & Culinary Reserves",
+    "seoDescription": "Curated extra virgin truffle oils, Kashmiri saffron, raw wildflower honey, and aged Modena balsamic reserves sourced directly from heritage estates.",
+    "footerText": "Single-origin spices, cold-pressed reserve oils, and heritage pantry provisions curated for culinary professionals and discerning kitchens.",
+    "copyrightText": "© 2026 Agam Gourmet. All rights reserved.",
+    "adminPasswordHash": "082d4f6013173302d0b965ddd2aeed1612e8a4254bd08c4944f57420dde0bbc0"
+  },
+  "home": {
+    "heroHeading": "Small-Batch Pantry Reserves Crafted for Discerning Tables",
+    "heroSubheading": "Single-Origin Spices, Cold-Pressed Oils & Artisanal Provisions",
+    "heroIntro": "Agam Gourmet partners directly with heritage estates, high-altitude apiaries, and family mills to bring unblended flavor and traceable provenance to fine dining kitchens and discerning home pantries.",
+    "heroImage": "./assets/images/hero-agam.jpg",
+    "primaryCtaText": "Explore Products",
+    "primaryCtaLink": "./products.html",
+    "secondaryCtaText": "Partner With Us",
+    "secondaryCtaLink": "./contact.html",
+    "announcementText": "Autumn Harvest Reserve Now Open for Wholesale & Hospitality Allocation",
+    "announcementLink": "./contact.html",
+    "whyChooseUs": [
+      {
+        "title": "Direct Estate Provenance",
+        "description": "Every harvest is sourced directly from single-origin farms, family olive mills, and highland apiaries with documented harvest dates."
+      },
+      {
+        "title": "Cold-Pressed & Unblended",
+        "description": "Zero artificial essences, neutral filler oils, or synthetic preservatives—only pure mechanical extraction and traditional aging."
+      },
+      {
+        "title": "Small-Batch Freshness",
+        "description": "Micro-lot bottling in UV-shielded amber glass and sealed apothecary vessels preserves volatile aromatics from harvest to plate."
+      },
+      {
+        "title": "Hospitality & Retail Ready",
+        "description": "Tailored formats for Michelin-aspiring tasting menus, boutique grocers, and bespoke corporate gifting programs."
+      }
+    ],
+    "contactCtaHeading": "Curate Your Pantry or Hospitality Program",
+    "contactCtaSubtext": "Connect directly with our team for wholesale allocations, seasonal tasting assortments, and private culinary consultations."
+  },
+  "products": [
+    {
+      "id": "prod-truffle-oil",
+      "name": "Black Truffle Reserve Extra Virgin Olive Oil",
+      "category": "Oils & Vinegars",
+      "mainImage": "./assets/images/product-truffle-oil.jpg",
+      "galleryImages": [
+        "./assets/images/product-truffle-detail-1.jpg",
+        "./assets/images/product-truffle-detail-2.jpg"
+      ],
+      "shortDescription": "Cold-pressed single-estate Umbrian olive oil slowly infused with sliced winter black truffles.",
+      "description": "Milled within six hours of harvest from hand-picked Moraiolo and Frantoio olives, then gently macerated with whole Périgord and Umbrian winter black truffles. Bottled in heavy UV-protected amber glass with a natural cork seal to safeguard deep earthy aromatics.",
+      "specifications": [
+        { "label": "Volume", "value": "250 ml / 8.45 fl oz" },
+        { "label": "Origin", "value": "Umbria, Italy" },
+        { "label": "Acidity", "value": "< 0.22% Free Oleic" },
+        { "label": "Pairing", "value": "Risotto, soft eggs, charred mushrooms" }
+      ],
+      "featured": true,
+      "active": true,
+      "order": 1
+    },
+    {
+      "id": "prod-kashmiri-saffron",
+      "name": "Pampore Estate Kashmiri Mongra Saffron",
+      "category": "Single-Origin Spices",
+      "mainImage": "./assets/images/product-saffron.jpg",
+      "galleryImages": [
+        "./assets/images/product-saffron-detail-1.jpg",
+        "./assets/images/product-saffron-detail-2.jpg"
+      ],
+      "shortDescription": "All-crimson Grade A+ hand-sorted stigmas prized for extraordinary crocin color and floral honeyed aroma.",
+      "description": "Harvested at dawn from the mineral-rich karewa plateaus of Pampore, each Crocus sativus blossom is stripped by hand on the morning of picking so only deep crimson Mongra stigmas enter our apothecary jars. Lab-verified for exceptional crocin, picrocrocin, and safranal concentration.",
+      "specifications": [
+        { "label": "Net Weight", "value": "5 g Apothecary Jar" },
+        { "label": "Origin", "value": "Pampore, Kashmir" },
+        { "label": "Grade", "value": "Mongra A+ Pure Red" },
+        { "label": "Harvest", "value": "Late Autumn Single-Estate" }
+      ],
+      "featured": true,
+      "active": true,
+      "order": 2
+    },
+    {
+      "id": "prod-acacia-honey",
+      "name": "Raw Himalayan Wildflower & Acacia Honey",
+      "category": "Raw Honey",
+      "mainImage": "./assets/images/product-honey.jpg",
+      "galleryImages": [
+        "./assets/images/product-honey-detail-1.jpg",
+        "./assets/images/product-honey-detail-2.jpg"
+      ],
+      "shortDescription": "Unheated, coarsely strained liquid gold from high-altitude acacia blossoms, sealed in natural beeswax.",
+      "description": "Collected from migratory hives stationed above 1,600 meters during the brief late-spring acacia bloom. Never flash-heated or micro-filtered, preserving delicate pollen enzymes, silky viscosity, and bright notes of white blossom and warm vanilla.",
+      "specifications": [
+        { "label": "Net Weight", "value": "340 g / 12 oz" },
+        { "label": "Origin", "value": "Lower Himalayan Foothills" },
+        { "label": "Processing", "value": "100% Raw & Unpasteurized" },
+        { "label": "Closure", "value": "Hand-Dipped Beeswax Seal" }
+      ],
+      "featured": true,
+      "active": true,
+      "order": 3
+    },
+    {
+      "id": "prod-balsamic-reserve",
+      "name": "25-Year Aged Modena Balsamic Reserve",
+      "category": "Oils & Vinegars",
+      "mainImage": "./assets/images/product-balsamic.jpg",
+      "galleryImages": [
+        "./assets/images/product-balsamic-detail-1.jpg",
+        "./assets/images/product-balsamic-detail-2.jpg"
+      ],
+      "shortDescription": "Velvety traditional vinegar matured across a battery of oak, chestnut, cherry, and juniper casks.",
+      "description": "Crafted exclusively from cooked Trebbiano and Lambrusco grape must and aged over a quarter-century through progressive wooden barrels in an ancestral Modena acetaia. Syrupy, balanced, and luminous with dark fig, toasted wood, and dried plum depth.",
+      "specifications": [
+        { "label": "Volume", "value": "250 ml Wax-Sealed Bottle" },
+        { "label": "Origin", "value": "Modena, Emilia-Romagna" },
+        { "label": "Maturation", "value": "25 Years Multi-Wood Cask" },
+        { "label": "Pairing", "value": "Aged Parmigiano, figs, gelato" }
+      ],
+      "featured": true,
+      "active": true,
+      "order": 4
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-verve",
+      "brandName": "Verve Bistro & Cellar",
+      "logo": "./assets/images/logos/logo-verve.svg",
+      "showcaseImage": "",
+      "websiteUrl": "https://example.com/verve-bistro",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "cust-maison-celeste",
+      "brandName": "Maison Celeste Hospitality",
+      "logo": "./assets/images/logos/logo-maison-celeste.svg",
+      "showcaseImage": "",
+      "websiteUrl": "https://example.com/maison-celeste",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "cust-saffron-kitchen",
+      "brandName": "The Saffron Kitchen Collective",
+      "logo": "./assets/images/logos/logo-saffron-kitchen.svg",
+      "showcaseImage": "",
+      "websiteUrl": "https://example.com/saffron-kitchen",
+      "order": 3,
+      "active": true
+    },
+    {
+      "id": "cust-hearth-crumb",
+      "brandName": "Hearth & Crumb Artisans",
+      "logo": "./assets/images/logos/logo-hearth-crumb.svg",
+      "showcaseImage": "",
+      "websiteUrl": "https://example.com/hearth-crumb",
+      "order": 4,
+      "active": true
+    },
+    {
+      "id": "cust-olive-vine",
+      "brandName": "Olive & Vine Provisioners",
+      "logo": "./assets/images/logos/logo-olive-vine.svg",
+      "showcaseImage": "",
+      "websiteUrl": "https://example.com/olive-vine",
+      "order": 5,
+      "active": true
+    },
+    {
+      "id": "cust-atelier-culinaire",
+      "brandName": "Atelier Culinaire",
+      "logo": "./assets/images/logos/logo-atelier-culinaire.svg",
+      "showcaseImage": "",
+      "websiteUrl": "",
+      "order": 6,
+      "active": true
+    }
+  ],
+  "about": {
+    "heading": "Rooted in Provenance, Guided by Craft",
+    "introduction": "Founded as a bridge between heritage growers and modern kitchens, Agam Gourmet curates pantry ingredients whose character is shaped by soil, climate, and patient technique.",
+    "story": "What began as a quiet sourcing notebook across Mediterranean olive groves and Himalayan spice valleys evolved into an independent culinary house. We work personally with each estate—tasting every press, verifying every harvest lot, and bottling in small quantities so nothing sits anonymous in a warehouse.",
+    "mission": "To preserve heirloom agricultural craft by connecting small-batch producers directly with chefs, retailers, and home cooks who value uncompromised ingredient integrity.",
+    "vision": "A culinary pantry defined by radical traceability, seasonal respect, and enduring partnerships across every region we source from.",
+    "coreValues": [
+      {
+        "title": "Single-Origin Honesty",
+        "description": "Every jar and bottle carries clear regional origin, harvest window, and extraction method without opaque blends."
+      },
+      {
+        "title": "Preservation of Craft",
+        "description": "We champion traditional stone pressing, hand-harvested stigmas, and slow wooden cask maturation over industrial shortcuts."
+      },
+      {
+        "title": "Sensory Rigor",
+        "description": "Each micro-lot undergoes sensory evaluation for aroma, acidity, viscosity, and finish before bearing the Agam Gourmet seal."
+      }
+    ],
+    "mainImage": "./assets/images/about-craft.jpg",
+    "additionalImages": [
+      "./assets/images/about-craft-detail.jpg"
+    ]
+  },
+  "contact": {
+    "whatsappNumber": "+91 98765 43210",
+    "contactNumber": "+91 98765 43210",
+    "email": "hello@agamgourmet.com",
+    "instagramUrl": "https://www.instagram.com/agamgourmet/",
+    "address": "42 Heritage Courtyard, Bandra West, Mumbai 400050, India",
+    "googleMapsUrl": "https://maps.google.com/?q=Bandra+West+Mumbai"
+  },
+  "formSettings": {
+    "web3formsAccessKey": "YOUR_WEB3FORMS_ACCESS_KEY",
+    "recipientNote": "Inquiries submit directly to Web3Forms without any backend server.",
+    "enableHoneypot": true,
+    "defaultSubjectPrefix": "[Agam Gourmet Inquiry] "
+  }
+}

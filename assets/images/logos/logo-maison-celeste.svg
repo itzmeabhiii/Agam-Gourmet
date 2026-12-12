@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" fill="none">
+  <circle cx="24" cy="32" r="15" stroke="#9A7B3E" stroke-width="1.5"/>
+  <circle cx="24" cy="32" r="5" fill="#2C3E2D"/>
+  <text x="50" y="33" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#171816">Maison Celeste</text>
+  <text x="50" y="46" font-family="sans-serif" font-size="8.5" letter-spacing="3" fill="#5C5B55">FINE HOSPITALITY</text>
+</svg>

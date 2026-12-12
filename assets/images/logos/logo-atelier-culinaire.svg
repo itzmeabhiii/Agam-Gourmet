@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" fill="none">
+  <rect x="10" y="18" width="28" height="28" rx="14" stroke="#171816" stroke-width="1.5"/>
+  <path d="M18 32H30M24 26V38" stroke="#2C3E2D" stroke-width="1.5"/>
+  <text x="48" y="33" font-family="Georgia, serif" font-size="17" font-weight="600" letter-spacing="1.8" fill="#171816">ATELIER</text>
+  <text x="48" y="46" font-family="sans-serif" font-size="9" letter-spacing="3.5" fill="#5C5B55">CULINAIRE</text>
+</svg>

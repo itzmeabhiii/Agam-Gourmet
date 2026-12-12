@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us — Agam Gourmet</title>
+    <meta
+      name="description"
+      content="Contact Agam Gourmet via WhatsApp, phone, email, Instagram, or our direct inquiry form."
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/logos/agam-mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body data-page-title="Contact Us">
+    <div id="local-preview-bar" class="local-preview-bar" hidden>
+      <div class="container local-preview-inner">
+        <span>Previewing local browser edits (saved in LocalStorage, not yet exported to data.json).</span>
+        <a href="./admin.html" class="local-preview-link">Return to Admin Portal &rarr;</a>
+      </div>
+    </div>
+
+    <div id="announcement-bar" class="announcement-bar" hidden>
+      <div class="container announcement-inner">
+        <a id="announcement-link" href="./contact.html" class="announcement-link"></a>
+        <button id="announcement-dismiss" type="button" class="announcement-dismiss" aria-label="Dismiss announcement">
+          &times;
+        </button>
+      </div>
+    </div>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-wordmark" aria-label="Agam Gourmet Home">
+          <img src="./assets/images/logos/agam-mark.svg" alt="Agam Gourmet mark" class="brand-logo js-brand-logo" />
+          <span class="brand-title js-brand-name">Agam Gourmet</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="./index.html" class="nav-link" data-nav-key="home">Home</a>
+
+          <div class="nav-dropdown">
+            <a href="./products.html" class="nav-link nav-dropdown-trigger" data-nav-key="products">
+              <span>Products</span>
+              <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </a>
+            <div id="nav-products-dropdown" class="nav-dropdown-panel" aria-label="Products catalog menu"></div>
+          </div>
+
+          <a href="./customers.html" class="nav-link" data-nav-key="customers">Customers</a>
+          <a href="./about.html" class="nav-link" data-nav-key="about">About Us</a>
+          <a href="./contact.html" class="nav-link" data-nav-key="contact">Contact Us</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="./contact.html" class="btn btn-primary header-cta">Inquire Now</a>
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobile-nav-drawer" class="mobile-drawer" hidden>
+      <div class="mobile-drawer-panel" role="dialog" aria-label="Mobile Navigation">
+        <div class="mobile-drawer-head">
+          <span class="brand-title js-brand-name">Agam Gourmet</span>
+          <button id="mobile-nav-close" type="button" class="icon-btn" aria-label="Close navigation menu">
+            &times;
+          </button>
+        </div>
+        <nav class="mobile-nav-links" aria-label="Mobile page links">
+          <a href="./index.html" class="mobile-nav-link" data-nav-key="home">Home</a>
+          <a href="./products.html" class="mobile-nav-link" data-nav-key="products">Products</a>
+          <div id="mobile-products-sublist" class="mobile-sublist"></div>
+          <a href="./customers.html" class="mobile-nav-link" data-nav-key="customers">Customers</a>
+          <a href="./about.html" class="mobile-nav-link" data-nav-key="about">About Us</a>
+          <a href="./contact.html" class="mobile-nav-link" data-nav-key="contact">Contact Us</a>
+        </nav>
+        <div class="mobile-drawer-foot">
+          <a href="./contact.html" class="btn btn-primary btn-full">Inquire Now</a>
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <div id="page-loader" class="page-loader" role="status" aria-live="polite">
+        Loading contact details...
+      </div>
+      <div id="data-load-error" class="container error-banner" hidden></div>
+
+      <section id="contact" class="section-band section-surface" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="contact-layout">
+            <div class="contact-details-col">
+              <p class="section-kicker">Direct Channels</p>
+              <h1 id="contact-heading" class="page-intro-title">Connect With Agam Gourmet</h1>
+              <p class="contact-intro">
+                Reach our sourcing and hospitality desk directly for wholesale pricing, bespoke gifting, or product tasting requests.
+              </p>
+
+              <div class="contact-channels-list">
+                <a
+                  id="contact-whatsapp-link"
+                  href="./contact.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-channel-item"
+                >
+                  <span class="channel-label">WhatsApp Concierge</span>
+                  <span id="contact-whatsapp-text" class="channel-value"></span>
+                </a>
+
+                <a id="contact-phone-link" href="./contact.html" class="contact-channel-item">
+                  <span class="channel-label">Telephone</span>
+                  <span id="contact-phone-text" class="channel-value"></span>
+                </a>
+
+                <a id="contact-email-link" href="./contact.html" class="contact-channel-item">
+                  <span class="channel-label">Email</span>
+                  <span id="contact-email-text" class="channel-value"></span>
+                </a>
+
+                <a
+                  id="contact-instagram-link"
+                  href="./contact.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-channel-item"
+                >
+                  <span class="channel-label">Instagram</span>
+                  <span id="contact-instagram-text" class="channel-value"></span>
+                </a>
+              </div>
+
+              <div class="contact-address-block">
+                <span class="channel-label">Atelier &amp; Tasting Address</span>
+                <div id="contact-address-text" class="address-text"></div>
+                <a
+                  id="contact-map-link"
+                  href="./contact.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm"
+                >
+                  Open in Google Maps &rarr;
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-form-col">
+              <form id="contact-form" class="contact-form" novalidate>
+                <h2 class="form-title">Send an Inquiry</h2>
+                <p class="form-subtitle">Fields marked with * are required.</p>
+
+                <input
+                  id="contact-botcheck"
+                  type="checkbox"
+                  name="botcheck"
+                  class="sr-only"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+
+                <div class="form-row-2">
+                  <div class="form-field">
+                    <label for="contact-name" class="field-label">Full Name *</label>
+                    <input
+                      id="contact-name"
+                      name="name"
+                      type="text"
+                      required
+                      class="field-input"
+                      placeholder="Aarav Mehta"
+                    />
+                  </div>
+                  <div class="form-field">
+                    <label for="contact-email" class="field-label">Email Address *</label>
+                    <input
+                      id="contact-email"
+                      name="email"
+                      type="email"
+                      required
+                      class="field-input"
+                      placeholder="chef@kitchen.com"
+                    />
+                  </div>
+                </div>
+
+                <div class="form-row-2">
+                  <div class="form-field">
+                    <label for="contact-phone" class="field-label">Phone Number</label>
+                    <input
+                      id="contact-phone"
+                      name="phone"
+                      type="tel"
+                      class="field-input"
+                      placeholder="+91 98765 43210"
+                    />
+                  </div>
+                  <div class="form-field">
+                    <label for="contact-subject" class="field-label">Subject</label>
+                    <input
+                      id="contact-subject"
+                      name="subject"
+                      type="text"
+                      class="field-input"
+                      placeholder="Wholesale &amp; Tasting Inquiry"
+                    />
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-message" class="field-label">Message *</label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    rows="5"
+                    required
+                    class="field-input field-textarea"
+                    placeholder="Share your culinary requirements, product interests, or order quantities..."
+                  ></textarea>
+                </div>
+
+                <div id="contact-form-status" class="form-status-banner" role="status" aria-live="polite" hidden></div>
+
+                <button id="contact-submit-btn" type="submit" class="btn btn-primary btn-full">
+                  Send Inquiry
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand-col">
+          <div class="footer-brand-row">
+            <img src="./assets/images/logos/agam-mark.svg" alt="Agam Gourmet mark" class="brand-logo js-brand-logo" />
+            <span class="brand-title js-brand-name">Agam Gourmet</span>
+          </div>
+          <div id="footer-description" class="footer-desc"></div>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-link-list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./products.html">Products</a></li>
+            <li><a href="./customers.html">Customers</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Management</h4>
+          <ul class="footer-link-list">
+            <li><a href="./admin.html">Admin Portal</a></li>
+            <li><a href="./data/data.json" target="_blank" rel="noopener noreferrer">View Source JSON</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p id="footer-copyright" class="footer-copy"></p>
+      </div>
+    </footer>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

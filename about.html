@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us — Agam Gourmet</title>
+    <meta
+      name="description"
+      content="Learn about Agam Gourmet provenance, culinary sourcing story, mission, vision, and core principles."
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/logos/agam-mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body data-page-title="About Us">
+    <div id="local-preview-bar" class="local-preview-bar" hidden>
+      <div class="container local-preview-inner">
+        <span>Previewing local browser edits (saved in LocalStorage, not yet exported to data.json).</span>
+        <a href="./admin.html" class="local-preview-link">Return to Admin Portal &rarr;</a>
+      </div>
+    </div>
+
+    <div id="announcement-bar" class="announcement-bar" hidden>
+      <div class="container announcement-inner">
+        <a id="announcement-link" href="./contact.html" class="announcement-link"></a>
+        <button id="announcement-dismiss" type="button" class="announcement-dismiss" aria-label="Dismiss announcement">
+          &times;
+        </button>
+      </div>
+    </div>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="./index.html" class="brand-wordmark" aria-label="Agam Gourmet Home">
+          <img src="./assets/images/logos/agam-mark.svg" alt="Agam Gourmet mark" class="brand-logo js-brand-logo" />
+          <span class="brand-title js-brand-name">Agam Gourmet</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="./index.html" class="nav-link" data-nav-key="home">Home</a>
+
+          <div class="nav-dropdown">
+            <a href="./products.html" class="nav-link nav-dropdown-trigger" data-nav-key="products">
+              <span>Products</span>
+              <svg class="nav-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9" />
+              </svg>
+            </a>
+            <div id="nav-products-dropdown" class="nav-dropdown-panel" aria-label="Products catalog menu"></div>
+          </div>
+
+          <a href="./customers.html" class="nav-link" data-nav-key="customers">Customers</a>
+          <a href="./about.html" class="nav-link" data-nav-key="about">About Us</a>
+          <a href="./contact.html" class="nav-link" data-nav-key="contact">Contact Us</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="./contact.html" class="btn btn-primary header-cta">Inquire Now</a>
+          <button
+            id="mobile-menu-toggle"
+            type="button"
+            class="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="mobile-nav-drawer" class="mobile-drawer" hidden>
+      <div class="mobile-drawer-panel" role="dialog" aria-label="Mobile Navigation">
+        <div class="mobile-drawer-head">
+          <span class="brand-title js-brand-name">Agam Gourmet</span>
+          <button id="mobile-nav-close" type="button" class="icon-btn" aria-label="Close navigation menu">
+            &times;
+          </button>
+        </div>
+        <nav class="mobile-nav-links" aria-label="Mobile page links">
+          <a href="./index.html" class="mobile-nav-link" data-nav-key="home">Home</a>
+          <a href="./products.html" class="mobile-nav-link" data-nav-key="products">Products</a>
+          <div id="mobile-products-sublist" class="mobile-sublist"></div>
+          <a href="./customers.html" class="mobile-nav-link" data-nav-key="customers">Customers</a>
+          <a href="./about.html" class="mobile-nav-link" data-nav-key="about">About Us</a>
+          <a href="./contact.html" class="mobile-nav-link" data-nav-key="contact">Contact Us</a>
+        </nav>
+        <div class="mobile-drawer-foot">
+          <a href="./contact.html" class="btn btn-primary btn-full">Inquire Now</a>
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <div id="page-loader" class="page-loader" role="status" aria-live="polite">
+        Loading Agam Gourmet story...
+      </div>
+      <div id="data-load-error" class="container error-banner" hidden></div>
+
+      <section id="about" class="section-band" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="about-layout">
+            <div class="about-copy-col">
+              <p class="section-kicker">About Agam Gourmet</p>
+              <h1 id="about-heading" class="page-intro-title"></h1>
+              <div id="about-intro" class="about-lead"></div>
+            </div>
+
+            <div class="about-media-col">
+              <figure class="about-main-frame">
+                <img
+                  id="about-main-image"
+                  src="./assets/images/about-craft.jpg"
+                  alt="Agam Gourmet pantry studio"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </figure>
+              <div id="about-additional-images" class="about-extras-grid" hidden></div>
+            </div>
+          </div>
+
+          <div class="about-story-mv-grid">
+            <div class="about-story-col">
+              <h2 class="mv-title">Our Story</h2>
+              <div id="about-story" class="about-body"></div>
+            </div>
+
+            <div class="mission-vision-grid">
+              <div class="mv-block">
+                <h2 class="mv-title">Our Mission</h2>
+                <div id="about-mission" class="mv-text"></div>
+              </div>
+              <div class="mv-block">
+                <h2 class="mv-title">Our Vision</h2>
+                <div id="about-vision" class="mv-text"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="values-section">
+            <h2 class="values-heading">Core Principles</h2>
+            <div id="about-values-grid" class="values-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band" aria-labelledby="contact-cta-heading">
+        <div class="container cta-band-inner">
+          <div>
+            <h2 id="contact-cta-heading" class="cta-band-heading"></h2>
+            <div id="contact-cta-subtext" class="cta-band-subtext"></div>
+          </div>
+          <a href="./contact.html" class="btn btn-light">Request Consultation</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand-col">
+          <div class="footer-brand-row">
+            <img src="./assets/images/logos/agam-mark.svg" alt="Agam Gourmet mark" class="brand-logo js-brand-logo" />
+            <span class="brand-title js-brand-name">Agam Gourmet</span>
+          </div>
+          <div id="footer-description" class="footer-desc"></div>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-link-list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./products.html">Products</a></li>
+            <li><a href="./customers.html">Customers</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="./contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Management</h4>
+          <ul class="footer-link-list">
+            <li><a href="./admin.html">Admin Portal</a></li>
+            <li><a href="./data/data.json" target="_blank" rel="noopener noreferrer">View Source JSON</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p id="footer-copyright" class="footer-copy"></p>
+      </div>
+    </footer>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

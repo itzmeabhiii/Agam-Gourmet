@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" fill="none">
+  <rect x="8" y="16" width="32" height="32" stroke="#171816" stroke-width="1.5"/>
+  <path d="M16 26L24 40L32 26" stroke="#2C3E2D" stroke-width="2" stroke-linecap="square"/>
+  <text x="52" y="34" font-family="Georgia, serif" font-size="18" font-weight="600" letter-spacing="2" fill="#171816">VERVE</text>
+  <text x="52" y="47" font-family="sans-serif" font-size="9" letter-spacing="3.5" fill="#5C5B55">BISTRO &amp; CELLAR</text>
+</svg>
