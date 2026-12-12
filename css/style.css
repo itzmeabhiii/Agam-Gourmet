@@ -192,14 +192,15 @@ button {
 .brand-wordmark {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   white-space: nowrap;
   flex-shrink: 0;
 }
 
 .brand-logo {
-  width: 28px;
-  height: 28px;
+  height: 50px;
+  width: auto;
+  max-width: 160px;
   object-fit: contain;
   flex-shrink: 0;
 }
@@ -1487,6 +1488,13 @@ button {
 }
 
 .footer-brand-row .brand-logo {
+  height: 46px;
+  width: auto;
+  max-width: 150px;
+}
+
+.footer-brand-row .brand-logo[src$=".svg"],
+.footer-brand-row .brand-logo[src^="data:image/svg"] {
   filter: brightness(0) invert(1);
 }
 
@@ -1832,6 +1840,11 @@ button {
 
   .header-inner {
     height: 64px;
+  }
+
+  .brand-logo {
+    height: 42px;
+    max-width: 120px;
   }
 
   .section-band {
