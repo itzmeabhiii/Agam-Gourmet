@@ -24,7 +24,7 @@
     />
     <link rel="stylesheet" href="./css/style.css" />
   </head>
-  <body>
+  <body class="is-loading-data">
     <!-- Optional local-draft indicator when Admin has unexported LocalStorage edits -->
     <div id="local-preview-bar" class="local-preview-bar" hidden>
       <div class="container local-preview-inner">
@@ -53,7 +53,7 @@
       <div class="container header-inner">
         <!-- Zone 1: Brand Wordmark -->
         <a href="./index.html" class="brand-wordmark" aria-label="Agam Gourmet Home">
-          <img src="./assets/images/logos/agam-mark.svg" alt="Agam Gourmet mark" class="brand-logo js-brand-logo" />
+          <img alt="Agam Gourmet mark" class="brand-logo js-brand-logo" hidden />
           <span class="brand-title js-brand-name">Agam Gourmet</span>
         </a>
 
@@ -141,10 +141,10 @@
           <div class="hero-media-frame">
             <img
               id="hero-image"
-              src="./assets/images/hero-agam.jpg"
               alt="Agam Gourmet artisanal pantry collection"
               class="hero-image"
               referrerpolicy="no-referrer"
+              hidden
             />
           </div>
         </div>
@@ -166,10 +166,10 @@
             <div class="home-about-media">
               <img
                 id="home-about-image"
-                src="./assets/images/about-craft.jpg"
                 alt="Agam Gourmet atelier"
                 loading="lazy"
                 referrerpolicy="no-referrer"
+                hidden
               />
             </div>
             <div class="home-about-copy">
@@ -241,10 +241,10 @@
               <figure class="about-main-frame">
                 <img
                   id="about-main-image"
-                  src="./assets/images/about-craft.jpg"
                   alt="Agam Gourmet pantry studio"
                   loading="lazy"
                   referrerpolicy="no-referrer"
+                  hidden
                 />
               </figure>
               <div id="about-additional-images" class="about-extras-grid" hidden></div>
@@ -441,7 +441,7 @@
       <div class="container footer-inner">
         <div class="footer-brand-col">
           <div class="footer-brand-row">
-            <img src="./assets/images/logos/agam-mark.svg" alt="Agam Gourmet mark" class="brand-logo js-brand-logo" />
+            <img alt="Agam Gourmet mark" class="brand-logo js-brand-logo" hidden />
             <span class="brand-title js-brand-name">Agam Gourmet</span>
           </div>
           <div id="footer-description" class="footer-desc"></div>

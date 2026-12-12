@@ -3,7 +3,13 @@
 import { STORAGE_KEYS, WEB3FORMS_ENDPOINT } from './config.js';
 import { initCustomersShowcase } from './customers.js';
 import { initProductsSection } from './products.js';
-import { escapeHtml, loadEffectiveSiteData, renderFormattedHtml, sanitizeUrl } from './storage.js';
+import {
+  escapeHtml,
+  getLocalDraftData,
+  loadEffectiveSiteData,
+  renderFormattedHtml,
+  sanitizeUrl,
+} from './storage.js';
 
 let currentFormSettings = null;
 let isSubmittingForm = false;
@@ -71,6 +77,11 @@ function applySeoMetadata(settings) {
     const ogDesc = document.querySelector('meta[property="og:description"]');
     if (ogDesc) ogDesc.setAttribute('content', settings.seoDescription);
   }
+  const logoSrc = sanitizeUrl(settings.brandLogo, { allowDataImage: true });
+  if (logoSrc) {
+    const iconLink = document.querySelector('link[rel="icon"]');
+    if (iconLink) iconLink.setAttribute('href', logoSrc);
+  }
 }
 
 /**
@@ -91,8 +102,11 @@ function renderBrandingAndChrome(data) {
     if (logoSrc) {
       img.src = logoSrc;
       img.alt = `${brandName} mark`;
+      img.hidden = false;
       img.style.display = 'block';
     } else {
+      img.removeAttribute('src');
+      img.hidden = true;
       img.style.display = 'none';
     }
   });
@@ -149,9 +163,15 @@ function renderHomeSection(data) {
 
   const heroImg = document.getElementById('hero-image');
   const heroSrc = sanitizeUrl(home.heroImage, { allowDataImage: true });
-  if (heroImg && heroSrc) {
-    heroImg.src = heroSrc;
-    heroImg.alt = home.heroHeading || 'Agam Gourmet artisanal pantry collection';
+  if (heroImg) {
+    if (heroSrc) {
+      heroImg.src = heroSrc;
+      heroImg.alt = home.heroHeading || 'Agam Gourmet artisanal pantry collection';
+      heroImg.hidden = false;
+    } else {
+      heroImg.removeAttribute('src');
+      heroImg.hidden = true;
+    }
   }
 
   const primaryBtn = document.getElementById('hero-primary-cta');
@@ -192,9 +212,15 @@ function renderHomeSection(data) {
   setRich('home-about-intro', about.introduction);
   const homeAboutImg = document.getElementById('home-about-image');
   const aboutMainSrc = sanitizeUrl(about.mainImage, { allowDataImage: true });
-  if (homeAboutImg && aboutMainSrc) {
-    homeAboutImg.src = aboutMainSrc;
-    homeAboutImg.alt = about.heading || 'Agam Gourmet culinary craft';
+  if (homeAboutImg) {
+    if (aboutMainSrc) {
+      homeAboutImg.src = aboutMainSrc;
+      homeAboutImg.alt = about.heading || 'Agam Gourmet culinary craft';
+      homeAboutImg.hidden = false;
+    } else {
+      homeAboutImg.removeAttribute('src');
+      homeAboutImg.hidden = true;
+    }
   }
 
   // Contact CTA band
@@ -224,9 +250,15 @@ function renderAboutSection(about) {
 
   const mainImg = document.getElementById('about-main-image');
   const mainSrc = sanitizeUrl(about.mainImage, { allowDataImage: true });
-  if (mainImg && mainSrc) {
-    mainImg.src = mainSrc;
-    mainImg.alt = about.heading || 'Agam Gourmet atelier';
+  if (mainImg) {
+    if (mainSrc) {
+      mainImg.src = mainSrc;
+      mainImg.alt = about.heading || 'Agam Gourmet atelier';
+      mainImg.hidden = false;
+    } else {
+      mainImg.removeAttribute('src');
+      mainImg.hidden = true;
+    }
   }
 
   const extrasWrap = document.getElementById('about-additional-images');
@@ -549,18 +581,27 @@ async function bootstrapStorefront() {
   wireNavigation();
   wireContactForm();
 
-  try {
-    const { data, source } = await loadEffectiveSiteData();
-    hydrateStorefront(data, source);
+  const localDraft = getLocalDraftData();
+  if (localDraft) {
+    hydrateStorefront(localDraft, 'local');
     if (errorBanner) errorBanner.hidden = true;
-  } catch (err) {
-    if (errorBanner) {
-      errorBanner.textContent =
-        err?.message || 'Unable to load website data. Please verify data/data.json is accessible.';
-      errorBanner.hidden = false;
-    }
-  } finally {
     if (loader) loader.hidden = true;
+    document.body.classList.remove('is-loading-data');
+  } else {
+    try {
+      const { data, source } = await loadEffectiveSiteData();
+      hydrateStorefront(data, source);
+      if (errorBanner) errorBanner.hidden = true;
+    } catch (err) {
+      if (errorBanner) {
+        errorBanner.textContent =
+          err?.message || 'Unable to load website data. Please verify data/data.json is accessible.';
+        errorBanner.hidden = false;
+      }
+    } finally {
+      if (loader) loader.hidden = true;
+      document.body.classList.remove('is-loading-data');
+    }
   }
 
   window.addEventListener('storage', async (e) => {

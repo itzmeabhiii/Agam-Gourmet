@@ -56,6 +56,15 @@ body.modal-open {
   overflow: hidden;
 }
 
+body.is-loading-data #main-content > section,
+body.is-loading-data .site-footer {
+  display: none;
+}
+
+body.is-loading-data .js-brand-logo {
+  visibility: hidden;
+}
+
 img {
   display: block;
   max-width: 100%;

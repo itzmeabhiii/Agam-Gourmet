@@ -17,7 +17,7 @@
     />
     <link rel="stylesheet" href="./css/style.css" />
   </head>
-  <body data-page-title="About Us">
+  <body data-page-title="About Us" class="is-loading-data">
     <div id="local-preview-bar" class="local-preview-bar" hidden>
       <div class="container local-preview-inner">
         <span>Previewing local browser edits (saved in LocalStorage, not yet exported to data.json).</span>
@@ -37,7 +37,7 @@
     <header class="site-header" id="top">
       <div class="container header-inner">
         <a href="./index.html" class="brand-wordmark" aria-label="Agam Gourmet Home">
-          <img src="./assets/images/logos/agam-mark.svg" alt="Agam Gourmet mark" class="brand-logo js-brand-logo" />
+          <img alt="Agam Gourmet mark" class="brand-logo js-brand-logo" hidden />
           <span class="brand-title js-brand-name">Agam Gourmet</span>
         </a>
 
@@ -120,10 +120,10 @@
               <figure class="about-main-frame">
                 <img
                   id="about-main-image"
-                  src="./assets/images/about-craft.jpg"
                   alt="Agam Gourmet pantry studio"
                   loading="lazy"
                   referrerpolicy="no-referrer"
+                  hidden
                 />
               </figure>
               <div id="about-additional-images" class="about-extras-grid" hidden></div>
@@ -170,7 +170,7 @@
       <div class="container footer-inner">
         <div class="footer-brand-col">
           <div class="footer-brand-row">
-            <img src="./assets/images/logos/agam-mark.svg" alt="Agam Gourmet mark" class="brand-logo js-brand-logo" />
+            <img alt="Agam Gourmet mark" class="brand-logo js-brand-logo" hidden />
             <span class="brand-title js-brand-name">Agam Gourmet</span>
           </div>
           <div id="footer-description" class="footer-desc"></div>

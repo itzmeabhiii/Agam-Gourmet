@@ -12,6 +12,7 @@ import {
   downloadJsonFile,
   escapeHtml,
   fetchRepositoryData,
+  getLocalDraftData,
   hasLocalDraft,
   loadEffectiveSiteData,
   processImageUpload,
@@ -189,6 +190,32 @@ function updateSyncBanner() {
   }
 }
 
+function applyAdminBranding(data) {
+  const settings = data?.settings || {};
+  const brandName = settings.brandName || 'Agam Gourmet';
+  const logoSrc = sanitizeUrl(settings.brandLogo, { allowDataImage: true });
+
+  document.querySelectorAll('.js-brand-name').forEach((el) => {
+    el.textContent = brandName;
+  });
+
+  document.querySelectorAll('.js-brand-logo').forEach((img) => {
+    if (logoSrc) {
+      img.src = logoSrc;
+      img.alt = brandName;
+      img.hidden = false;
+    } else {
+      img.removeAttribute('src');
+      img.hidden = true;
+    }
+  });
+
+  if (logoSrc) {
+    const iconLink = document.querySelector('link[rel="icon"]');
+    if (iconLink) iconLink.setAttribute('href', logoSrc);
+  }
+}
+
 /**
  * Commits mutated siteData to LocalStorage and updates UI state.
  * @param {any} nextData
@@ -202,6 +229,7 @@ function commitSiteData(nextData, toastMsg) {
     return false;
   }
   siteData = nextData;
+  applyAdminBranding(siteData);
   updateSyncBanner();
   if (toastMsg) showToast(toastMsg, 'success');
   return true;
@@ -2339,6 +2367,7 @@ function renderJsonDataManagement(container) {
           const fresh = await fetchRepositoryData();
           clearLocalDraftData();
           siteData = fresh;
+          applyAdminBranding(siteData);
           updateSyncBanner();
           showToast('Restored repository data.json.', 'success');
           renderJsonDataManagement(container);
@@ -2401,6 +2430,7 @@ function wireAdminShell() {
           const fresh = await fetchRepositoryData();
           clearLocalDraftData();
           siteData = fresh;
+          applyAdminBranding(siteData);
           updateSyncBanner();
           showToast('Local edits discarded; restored repository data.', 'success');
           renderSection(activeSection);
@@ -2427,10 +2457,16 @@ async function bootstrapAdmin() {
   wireLoginGate();
   wireAdminShell();
 
+  const localDraft = getLocalDraftData();
+  if (localDraft) {
+    applyAdminBranding(localDraft);
+  }
+
   try {
     const loaded = await loadEffectiveSiteData();
     siteData = loaded.data;
     dataSource = loaded.source;
+    applyAdminBranding(siteData);
 
     if (isAuthenticated()) {
       unlockPortal();
