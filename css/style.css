@@ -1542,12 +1542,35 @@ button {
 
 .footer-bottom {
   padding-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 24px;
 }
 
 .footer-copy {
   margin: 0;
   font-size: 0.875rem;
   color: #9e9c94;
+}
+
+.footer-credit {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #b7b5ad;
+}
+
+.footer-credit a {
+  color: #fbfbf9;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 160ms var(--ease-out);
+}
+
+.footer-credit a:hover {
+  color: #ffffff;
 }
 
 /* EMPTY STATE */
